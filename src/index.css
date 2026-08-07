@@ -1,0 +1,84 @@
+:root {
+  --kat-font-sans:
+    ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji",
+    "Segoe UI Symbol", "Noto Color Emoji";
+  --kat-font-mono:
+    ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+    "Courier New", monospace;
+
+  --kat-color-orange-300: #ff9c62;
+  --kat-color-orange-400: #ff8036;
+  --kat-color-orange-500: #ff640a;
+  --kat-color-orange-600: #d25108;
+  --kat-color-orange-900: #481b02;
+
+  --kat-color-neutral-50: #fff;
+  --kat-color-neutral-100: #f2f2f2;
+  --kat-color-neutral-200: #d8d8d8;
+  --kat-color-neutral-300: #bbb;
+  --kat-color-neutral-400: #8c8c8c;
+  --kat-color-neutral-500: #636363;
+  --kat-color-neutral-600: #414141;
+  --kat-color-neutral-700: #272727;
+  --kat-color-neutral-800: #151515;
+  --kat-color-neutral-900: #000;
+
+  --kat-color-taupe-600: #a59e88;
+  --kat-color-black: #000;
+  --kat-color-white: #fff;
+
+  --kat-spacing: 1px;
+  --kat-container-2xs: 18rem;
+
+  --kat-text-xs: 0.75rem;
+  --kat-text-xs--line-height: calc(1 / 0.75);
+  --kat-text-sm: 0.875rem;
+  --kat-text-sm--line-height: calc(1.25 / 0.875);
+  --kat-text-base: 1rem;
+  --kat-text-base--line-height: calc(1.5 / 1);
+
+  --kat-font-weight-normal: 400;
+  --kat-font-weight-medium: 500;
+  --kat-font-weight-semibold: 600;
+  --kat-font-weight-bold: 700;
+
+  --kat-tracking-wider: 0.05em;
+  --kat-radius-lg: 0.5rem;
+  --kat-radius-xl: 0.75rem;
+  --kat-ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+  --kat-aspect-video: 16 / 9;
+
+  --kat-default-transition-duration: 0.15s;
+  --kat-default-transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  --kat-default-font-family: var(--kat-font-sans);
+  --kat-default-mono-font-family: var(--kat-font-mono);
+
+  --kat-background-image-gradient-9001000: linear-gradient(
+    180deg,
+    #000,
+    #14151900
+  );
+  --kat-background-image-gradient-90001000: linear-gradient(
+    180deg,
+    #0000,
+    #000
+  );
+
+  --kat-color-icon-tertiary: var(--kat-color-neutral-50);
+  --kat-color-icon-tertiary-hover: var(--kat-color-neutral-50);
+  --kat-color-icon-tertiary-pressed: var(--kat-color-neutral-50);
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--kat-color-neutral-900);
+  color: var(--kat-color-neutral-50);
+  font-family: var(--kat-default-font-family);
+}
